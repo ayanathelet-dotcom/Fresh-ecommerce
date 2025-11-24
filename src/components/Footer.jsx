@@ -19,6 +19,19 @@ const Footer = () => {
                     <li>Privacy Policy</li>
                 </ul>
             </div>
+              <div>
+                <p className='text-xl font-medium mb-5'>GET IN TOUCH</p>
+                <ul className='flex flex-col gap-1 text-gray-600'>
+                    <li>+1-212-756-3280</li>
+                    <li>Contact@forever.com</li>
+                    <li>Develop by Ayan Siddique</li>
+                </ul>
+            </div>
+        </div>
+        <div>
+            <hr/>
+            <p className='py-5 text-sm text-center'>copyright 2025@ forever.com - All Right Reserved.</p>
+
         </div>
     </div>
   )
